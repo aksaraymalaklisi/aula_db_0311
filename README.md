@@ -22,7 +22,7 @@ Password: `teste123`
 
 ## Comandos executados durante a aula
 
-Os comandos abaixos não possuem as mesmas strings que os comandos usados durante a aula.  
+Os comandos abaixo não possuem as mesmas strings que os comandos usados durante a aula.  
 
 `CREATE (f:Pessoa {nome: "Roberto", cidade: 'Belford Roxo'})`  
 `CREATE (f:Pessoa {nome: "Carlos", cidade: 'Tanguá'})`  
