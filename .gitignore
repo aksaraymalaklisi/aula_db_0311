@@ -1,0 +1,22 @@
+# Neo4j database files
+/data/
+/logs/
+/import/
+/plugins/
+/certificates/
+/conf/
+/run/
+
+# Build artifacts and dependencies (if using a build system like Maven or Gradle)
+target/
+build/
+.gradle/
+.idea/
+*.iml
+
+# IDE-specific files
+.DS_Store
+*.swp
+*~
+# Other common ignored files
+.env
